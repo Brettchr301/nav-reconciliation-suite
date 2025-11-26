@@ -1,0 +1,28 @@
+# Output files
+*.xlsx
+*.xls
+break_log.csv
+
+# Temp
+*.tmp
+~$*
+
+# PowerShell
+*.ps1xml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# Don't commit actual NAV files
+nav_packages/
+custodian_statements/
+internal_exports/
